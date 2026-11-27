@@ -1,0 +1,10 @@
+[
+  {"question": "How many days of annual leave do employees get?", "expected_source": "leave_policy.md", "expected_keywords": ["24"]},
+  {"question": "How many unused leave days can be carried forward?", "expected_source": "leave_policy.md", "expected_keywords": ["8"]},
+  {"question": "When is a medical certificate needed for sick leave?", "expected_source": "leave_policy.md", "expected_keywords": ["2"]},
+  {"question": "How long is paternity leave?", "expected_source": "leave_policy.md", "expected_keywords": ["10"]},
+  {"question": "How long does the password reset link stay valid?", "expected_source": "it_support_faq.md", "expected_keywords": ["30"]},
+  {"question": "What is the minimum password length?", "expected_source": "it_support_faq.md", "expected_keywords": ["12"]},
+  {"question": "Who do I contact if my laptop is stolen?", "expected_source": "it_support_faq.md", "expected_keywords": ["helpdesk"]},
+  {"question": "What are the IT helpdesk working hours?", "expected_source": "it_support_faq.md", "expected_keywords": ["9", "6"]}
+]
